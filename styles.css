@@ -1,7 +1,5 @@
 /*  your css code here. If applicable */
-table, th, tr, td {
-	border : 1px solid black;
-}
-table, th, th {
-	background-color : yellow;
+table, thead, tbody, th, tr, td {
+  background-color : yellow;
+	border: 1px solid black;
 }
